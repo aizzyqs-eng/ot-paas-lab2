@@ -4,8 +4,8 @@ from flask import Flask, render_template_string
 
 app = Flask(__name__)
 
-VERSION = "1.0"
-MESSAGE = "Первая версия приложения."
+VERSION = "1.1"
+MESSAGE = "После обновления приложение показывает версию 1.1."
 PAGE = """<!doctype html>
 <html lang="ru">
 <head>
